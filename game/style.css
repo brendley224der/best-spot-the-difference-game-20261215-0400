@@ -1,0 +1,21 @@
+/* Twinlight Atelier — the page is a quiet gallery wall; the canvas is the art. */
+* { box-sizing: border-box; }
+html, body {
+  margin: 0; padding: 0; min-height: 100%;
+  background: radial-gradient(1200px 700px at 50% 30%, #34265a 0%, #1c1430 70%);
+  display: flex; align-items: center; justify-content: center;
+  font-family: Georgia, "Times New Roman", serif;
+}
+#game {
+  width: min(1280px, 100vw);
+  height: auto;
+  aspect-ratio: 1280 / 800;
+  display: block;
+  cursor: crosshair;
+  border-radius: 10px;
+  box-shadow: 0 24px 70px rgba(0, 0, 0, .55);
+}
+#status {
+  position: absolute; width: 1px; height: 1px;
+  overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap;
+}
